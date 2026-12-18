@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "gegenereerd_utc": "2026-12-18T18:05:04Z",
+  "gegenereerd_utc": "2026-12-18T19:21:35Z",
   "eur_usd": {
     "waarde": 1.0711,
     "bron": "ECB via Frankfurter",
@@ -9,222 +9,222 @@
     "tweede_bron": "Swissquote",
     "tweede_bron_soort": "actuele middenkoers",
     "tweede_bron_bevestigd": true,
-    "afwijking_pct": 0.197
+    "afwijking_pct": 0.2572
   },
   "koers_voor_omrekening": {
-    "waarde": 1.06899,
+    "waarde": 1.068345,
     "bron": "Swissquote EUR/USD",
-    "tijdstempel_utc": "2026-12-18T18:05:00Z"
+    "tijdstempel_utc": "2026-12-18T19:21:33Z"
   },
   "metalen": {
     "XAU": {
-      "eur_per_oz": 3423.4372,
-      "verandering_24u_pct": -1.3715,
-      "verandering_bron": "gold-api.com spot t.o.v. 2026-12-17T18:04:37Z",
-      "verandering_future_pct": -1.7,
+      "eur_per_oz": 3423.4633,
+      "verandering_24u_pct": -1.2989,
+      "verandering_bron": "gold-api.com spot t.o.v. 2026-12-17T19:04:38Z",
+      "verandering_future_pct": -1.666,
       "verandering_future_bron": "Yahoo Finance GC=F (slot tegenover vorig slot)",
       "bron": "gold-api.com, omgerekend met Swissquote EUR/USD",
-      "tijdstempel_utc": "2026-12-18T18:04:39Z",
+      "tijdstempel_utc": "2026-12-18T19:21:09Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
-      "afwijking_pct": 0.087
+      "afwijking_pct": 0.1668
     },
     "XAG": {
-      "eur_per_oz": 40.2693,
-      "verandering_24u_pct": -1.3226,
-      "verandering_bron": "gold-api.com spot t.o.v. 2026-12-17T18:04:37Z",
-      "verandering_future_pct": -1.468,
+      "eur_per_oz": 40.0905,
+      "verandering_24u_pct": -1.3985,
+      "verandering_bron": "gold-api.com spot t.o.v. 2026-12-17T19:05:07Z",
+      "verandering_future_pct": -1.491,
       "verandering_future_bron": "Yahoo Finance SI=F (slot tegenover vorig slot)",
       "bron": "gold-api.com, omgerekend met Swissquote EUR/USD",
-      "tijdstempel_utc": "2026-12-18T18:04:39Z",
+      "tijdstempel_utc": "2026-12-18T19:21:09Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
-      "afwijking_pct": 0.0906
+      "afwijking_pct": 0.1179
     },
     "XPT": {
-      "eur_per_oz": 1238.1874,
-      "verandering_24u_pct": -0.647,
-      "verandering_bron": "gold-api.com spot t.o.v. 2026-12-17T18:04:40Z",
-      "verandering_future_pct": -0.121,
+      "eur_per_oz": 1241.4436,
+      "verandering_24u_pct": -0.1325,
+      "verandering_bron": "gold-api.com spot t.o.v. 2026-12-17T19:04:41Z",
+      "verandering_future_pct": 0.083,
       "verandering_future_bron": "Yahoo Finance PL=F (slot tegenover vorig slot)",
       "bron": "gold-api.com, omgerekend met Swissquote EUR/USD",
-      "tijdstempel_utc": "2026-12-18T18:04:42Z",
+      "tijdstempel_utc": "2026-12-18T19:21:12Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
-      "afwijking_pct": 0.3245
+      "afwijking_pct": 0.1218
     },
     "XPD": {
-      "eur_per_oz": 860.6255,
-      "verandering_24u_pct": -0.244,
-      "verandering_bron": "gold-api.com spot t.o.v. 2026-12-17T18:04:39Z",
-      "verandering_future_pct": -0.704,
+      "eur_per_oz": 860.443,
+      "verandering_24u_pct": -0.2171,
+      "verandering_bron": "gold-api.com spot t.o.v. 2026-12-17T19:04:39Z",
+      "verandering_future_pct": -0.487,
       "verandering_future_bron": "Yahoo Finance PA=F (slot tegenover vorig slot)",
       "bron": "gold-api.com, omgerekend met Swissquote EUR/USD",
-      "tijdstempel_utc": "2026-12-18T18:04:41Z",
+      "tijdstempel_utc": "2026-12-18T19:21:11Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
-      "afwijking_pct": 0.5261
+      "afwijking_pct": 0.223
     }
   },
   "crypto": {
     "ranglijst_bevestigd": true,
     "tweede_bron_bevestigd": true,
-    "max_afwijking_pct": 0.1952,
+    "max_afwijking_pct": 0.3137,
     "top10": [
       {
         "rang": 1,
         "symbool": "BTC",
         "naam": "Bitcoin",
         "type": "crypto",
-        "eur": 42763.0,
-        "verandering_24u_pct": -0.912,
-        "marktwaarde_eur": 860570875530,
+        "eur": 42813.0,
+        "verandering_24u_pct": -0.5553,
+        "marktwaarde_eur": 861659192400,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.1952
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.0711
       },
       {
         "rang": 2,
         "symbool": "ETH",
         "naam": "Ethereum",
         "type": "crypto",
-        "eur": 1401.27,
-        "verandering_24u_pct": 0.6705,
-        "marktwaarde_eur": 171395333834,
+        "eur": 1399.66,
+        "verandering_24u_pct": 0.7168,
+        "marktwaarde_eur": 171214937377,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.1709
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.0624
       },
       {
         "rang": 3,
         "symbool": "USDT",
         "naam": "Tether",
         "type": "stablecoin",
-        "eur": 0.934732,
-        "verandering_24u_pct": 0.2332,
-        "marktwaarde_eur": 160516636628,
+        "eur": 0.935202,
+        "verandering_24u_pct": 0.3196,
+        "marktwaarde_eur": 160597247384,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.0364
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.0141
       },
       {
         "rang": 4,
         "symbool": "USDC",
         "naam": "USDC",
         "type": "stablecoin",
-        "eur": 0.935118,
-        "verandering_24u_pct": 0.2375,
-        "marktwaarde_eur": 64561443540,
+        "eur": 0.935618,
+        "verandering_24u_pct": 0.329,
+        "marktwaarde_eur": 64595837354,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.0004
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.0464
       },
       {
         "rang": 5,
         "symbool": "BNB",
         "naam": "BNB",
         "type": "crypto",
-        "eur": 414.41,
-        "verandering_24u_pct": -0.2147,
-        "marktwaarde_eur": 54498156981,
+        "eur": 415.13,
+        "verandering_24u_pct": 0.0543,
+        "marktwaarde_eur": 54593980134,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.1865
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.0468
       },
       {
         "rang": 6,
         "symbool": "XRP",
         "naam": "XRP",
         "type": "crypto",
-        "eur": 0.71613,
-        "verandering_24u_pct": -1.5229,
-        "marktwaarde_eur": 45650843213,
+        "eur": 0.720978,
+        "verandering_24u_pct": -0.8791,
+        "marktwaarde_eur": 45956192007,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.0663
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.0602
       },
       {
         "rang": 7,
         "symbool": "SOL",
         "naam": "Solana",
         "type": "crypto",
-        "eur": 53.73,
-        "verandering_24u_pct": -1.3778,
-        "marktwaarde_eur": 32006156892,
+        "eur": 54.04,
+        "verandering_24u_pct": -0.1409,
+        "marktwaarde_eur": 32198122035,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.1186
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.3137
       },
       {
         "rang": 8,
         "symbool": "TRX",
         "naam": "TRON",
         "type": "crypto",
-        "eur": 0.262606,
-        "verandering_24u_pct": 0.0027,
-        "marktwaarde_eur": 24972125922,
+        "eur": 0.263022,
+        "verandering_24u_pct": 0.4401,
+        "marktwaarde_eur": 25011877063,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.0323
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.0063
       },
       {
         "rang": 9,
         "symbool": "HYPE",
         "naam": "Hyperliquid",
         "type": "crypto",
-        "eur": 61.05,
-        "verandering_24u_pct": -1.2047,
-        "marktwaarde_eur": 14371636567,
+        "eur": 61.24,
+        "verandering_24u_pct": 0.312,
+        "marktwaarde_eur": 14414727864,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.1696
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.2065
       },
       {
         "rang": 10,
         "symbool": "ZEC",
         "naam": "Zcash",
         "type": "crypto",
-        "eur": 623.91,
-        "verandering_24u_pct": -1.3199,
-        "marktwaarde_eur": 10669394699,
+        "eur": 616.55,
+        "verandering_24u_pct": -3.7901,
+        "marktwaarde_eur": 10542468352,
         "bron": "CoinGecko",
-        "tijdstempel_utc": "2026-12-18T18:03:50.000Z",
-        "afwijking_pct": 0.0468
+        "tijdstempel_utc": "2026-12-18T19:20:56.000Z",
+        "afwijking_pct": 0.1147
       }
     ]
   },
   "indices": {
     "SPX": {
-      "stand": 7293.59,
+      "stand": 7290.85,
       "valuta": "USD",
-      "verandering_24u_pct": 1.348,
+      "verandering_24u_pct": 1.31,
       "verandering_label": "lopende handelsdag",
       "marktstatus": "open",
-      "laatste_handel_utc": "2026-12-18T18:05:07Z",
+      "laatste_handel_utc": "2026-12-18T19:21:38Z",
       "bron": "Yahoo Finance",
       "tweede_bron": null,
       "tweede_bron_bevestigd": false,
       "afwijking_pct": null
     },
     "IXIC": {
-      "stand": 24761.8,
+      "stand": 24786.248,
       "valuta": "USD",
-      "verandering_24u_pct": 1.399,
+      "verandering_24u_pct": 1.499,
       "verandering_label": "lopende handelsdag",
       "marktstatus": "open",
-      "laatste_handel_utc": "2026-12-18T18:04:59Z",
+      "laatste_handel_utc": "2026-12-18T19:21:37Z",
       "bron": "Yahoo Finance",
       "tweede_bron": null,
       "tweede_bron_bevestigd": false,
       "afwijking_pct": null
     },
     "DJI": {
-      "stand": 49673.29,
+      "stand": 49588.71,
       "valuta": "USD",
-      "verandering_24u_pct": 1.428,
+      "verandering_24u_pct": 1.256,
       "verandering_label": "lopende handelsdag",
       "marktstatus": "open",
-      "laatste_handel_utc": "2026-12-18T18:05:08Z",
+      "laatste_handel_utc": "2026-12-18T19:21:39Z",
       "bron": "Yahoo Finance",
       "tweede_bron": null,
       "tweede_bron_bevestigd": false,
