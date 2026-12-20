@@ -1,15 +1,15 @@
 {
   "versie": 1,
-  "gegenereerd_utc": "2026-12-20T17:12:36Z",
+  "gegenereerd_utc": "2026-12-20T17:13:15Z",
   "eur_usd": {
-    "waarde": null,
+    "waarde": 1.0704,
     "bron": "ECB via Frankfurter",
-    "tijdstempel_utc": null,
+    "tijdstempel_utc": "2026-12-18T00:00:00Z",
     "soort": "ECB-dagkoers",
     "tweede_bron": "Swissquote",
     "tweede_bron_soort": "actuele middenkoers",
-    "tweede_bron_bevestigd": false,
-    "afwijking_pct": null
+    "tweede_bron_bevestigd": true,
+    "afwijking_pct": 0.362
   },
   "koers_voor_omrekening": {
     "waarde": 1.066525,
@@ -24,7 +24,7 @@
       "verandering_future_pct": -1.518,
       "verandering_future_bron": "Yahoo Finance GC=F (slot tegenover vorig slot)",
       "bron": "gold-api.com, omgerekend met Swissquote EUR/USD",
-      "tijdstempel_utc": "2026-12-20T17:12:32Z",
+      "tijdstempel_utc": "2026-12-20T17:13:02Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
       "afwijking_pct": 0.0026
@@ -36,7 +36,7 @@
       "verandering_future_pct": -1.333,
       "verandering_future_bron": "Yahoo Finance SI=F (slot tegenover vorig slot)",
       "bron": "gold-api.com, omgerekend met Swissquote EUR/USD",
-      "tijdstempel_utc": "2026-12-20T17:12:31Z",
+      "tijdstempel_utc": "2026-12-20T17:13:01Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
       "afwijking_pct": 0.0396
@@ -48,7 +48,7 @@
       "verandering_future_pct": 0.099,
       "verandering_future_bron": "Yahoo Finance PL=F (slot tegenover vorig slot)",
       "bron": "gold-api.com, omgerekend met Swissquote EUR/USD",
-      "tijdstempel_utc": "2026-12-20T17:12:35Z",
+      "tijdstempel_utc": "2026-12-20T17:13:05Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
       "afwijking_pct": 0.0264
@@ -60,7 +60,7 @@
       "verandering_future_pct": -0.563,
       "verandering_future_bron": "Yahoo Finance PA=F (slot tegenover vorig slot)",
       "bron": "gold-api.com, omgerekend met Swissquote EUR/USD",
-      "tijdstempel_utc": "2026-12-20T17:12:33Z",
+      "tijdstempel_utc": "2026-12-20T17:13:03Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
       "afwijking_pct": 0.1255
@@ -256,7 +256,6 @@
     }
   },
   "fouten": [
-    "EUR/USD Frankfurter: <urlopen error [Errno 11001] getaddrinfo failed>",
     "AEX wijkt 1.44% af tussen Yahoo en Swissquote",
     "SPX, IXIC, DJI, SX5E: geen gratis tweede bron zonder sleutel (Stooq geeft 404 of een browsercontrole)"
   ]
