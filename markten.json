@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "gegenereerd_utc": "2026-12-22T05:04:53Z",
+  "gegenereerd_utc": "2026-12-22T05:05:04Z",
   "eur_usd": {
     "waarde": 1.0707,
     "bron": "ECB via Frankfurter",
@@ -14,7 +14,7 @@
   "koers_voor_omrekening": {
     "waarde": 1.068435,
     "bron": "Swissquote EUR/USD",
-    "tijdstempel_utc": "2026-12-22T05:04:42Z"
+    "tijdstempel_utc": "2026-12-22T05:05:02Z"
   },
   "metalen": {
     "XAU": {
@@ -27,19 +27,19 @@
       "tijdstempel_utc": "2026-12-22T05:04:35Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
-      "afwijking_pct": 0.0046
+      "afwijking_pct": 0.0036
     },
     "XAG": {
-      "eur_per_oz": 38.8732,
-      "verandering_24u_pct": -2.9092,
+      "eur_per_oz": 38.8489,
+      "verandering_24u_pct": -2.97,
       "verandering_bron": "gold-api.com spot t.o.v. 2026-12-21T08:05:02Z",
-      "verandering_future_pct": -1.362,
+      "verandering_future_pct": -1.35,
       "verandering_future_bron": "Yahoo Finance SI=F (slot tegenover vorig slot)",
       "bron": "gold-api.com, omgerekend met Swissquote EUR/USD",
-      "tijdstempel_utc": "2026-12-22T05:04:35Z",
+      "tijdstempel_utc": "2026-12-22T05:05:05Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
-      "afwijking_pct": 0.059
+      "afwijking_pct": 0.006
     },
     "XPT": {
       "eur_per_oz": 1231.6332,
@@ -51,7 +51,7 @@
       "tijdstempel_utc": "2026-12-22T05:04:38Z",
       "tweede_bron": "Swissquote",
       "tweede_bron_bevestigd": true,
-      "afwijking_pct": 0.008
+      "afwijking_pct": 0.0042
     },
     "XPD": {
       "eur_per_oz": 849.8411,
